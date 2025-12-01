@@ -1,0 +1,16 @@
+package basics;
+
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+public class MatcherExample {
+	public static void main(String[] args) {
+		Pattern P = Pattern.compile("geeks");
+		Matcher m = P.matcher("geeksforgeeks.org");
+		while (m.find()) {
+			System.out.println("Pattern found from " + m.start() + "to" + (m.end() - 1));
+			
+		}
+	}
+
+}
